@@ -1,0 +1,18 @@
+[package]
+name = "ml_operator_kuber"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kube = { version = "0.93.1", features = ["runtime", "client", "derive"] }
+k8s-openapi = { version = "0.22.0", features = ["v1_29"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+tch = { version = "0.19.0", features = ["download-libtorch"] }
+schemars = "0.8"
+chrono = "0.4"
